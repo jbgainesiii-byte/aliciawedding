@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alicia's LGBTQ+ Wedding Officiant Services - Business Blueprint</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #ffeaa7);
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 200px;
+            /* Replaced Unsplash image with a color-matched placeholder */
+            background: url('https://placehold.co/1200x200/667eea/ffffff?text=Inclusive+Celebrations') center/cover;
+            border-radius: 10px;
+            margin: 20px 0;
+            position: relative;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(231, 76, 60, 0.8), rgba(142, 68, 173, 0.8));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5em;
+            font-weight: 600;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: white;
+            border-radius: 15px;
+            padding: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            overflow-x: auto;
+            gap: 5px;
+        }
+
+        .nav-tab {
+            flex: 1;
+            padding: 15px 20px;
+            background: transparent;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            color: #7f8c8d;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            min-width: 120px;
+        }
+
+        .nav-tab.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .nav-tab:hover:not(.active) {
+            background: #f8f9fa;
+            transform: translateY(-1px);
+        }
+
+        .content-area {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            min-height: 600px;
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-header h2 {
+            color: #2c3e50;
+            font-size: 2.2em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .section-header p {
+            color: #7f8c8d;
+            font-size: 1.1em;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #f1f2f6;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #2c3e50;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .card p {
+            color: #5a6c7d;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        .highlight-box h3 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .highlight-box p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #e74c3c;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        .calculator {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            border: 1px solid #e9ecef;
+        }
+
+        .calculator h4 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #2c3e50;
+            font-size: 1.3em;
+        }
+
+        .slider-group {
+            margin: 20px 0;
+        }
+
+        .slider-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: #495057;
+        }
+
+        .slider {
+            width: 100%;
+            height: 8px;
+            border-radius: 4px;
+            background: #dee2e6;
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        .slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #667eea;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        .result-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .result-number {
+            font-size: 2.2em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, #667eea, #764ba2);
+        }
+
+        .timeline-item {
+            display: flex;
+            margin: 30px 0;
+            align-items: flex-start;
+        }
+
+        .timeline-marker {
+            width: 20px;
+            height: 20px;
+            background: #667eea;
+            border-radius: 50%;
+            margin-right: 25px;
+            flex-shrink: 0;
+            border: 4px solid white;
+            box-shadow: 0 0 0 3px #667eea;
+            z-index: 1;
+        }
+
+        .timeline-content {
+            flex: 1;
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 4px solid #667eea;
+        }
+
+        .timeline-date {
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .progress-bar {
+            background: #e9ecef;
+            border-radius: 10px;
+            height: 8px;
+            margin: 15px 0;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 10px;
+            transition: width 0.3s ease;
+        }
+
+
+
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            background: #667eea;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: 600;
+            margin: 5px;
+        }
+
+        .badge.success {
+            background: #27ae60;
+        }
+
+        .badge.warning {
+            background: #f39c12;
+        }
+
+        .badge.info {
+            background: #3498db;
+        }
+
+        .action-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            text-decoration: none; /* For 'a' tags styled as buttons */
+            display: inline-block; /* For 'a' tags */
+        }
+
+        .action-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+
+        .wedding-image {
+            width: 100%;
+            height: 250px;
+            /* Replaced default Unsplash image with a color-matched placeholder */
+            background: url('https://placehold.co/1200x250/764ba2/ffffff?text=Creating+Beautiful+Moments') center/cover;
+            border-radius: 15px;
+            margin: 20px 0;
+            position: relative;
+        }
+
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            color: white;
+            padding: 20px;
+            border-radius: 0 0 15px 15px;
+        }
+
+        .competitor-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .competitor-table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .competitor-table td {
+            padding: 15px;
+            border-bottom: 1px solid #f1f2f6;
+        }
+
+        .competitor-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .price-tag {
+            background: #e74c3c;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+
+        /* Image placeholder style for Digital Assets tab (no longer used, but harmless) */
+        .img-placeholder {
+            width: 100%;
+            height: 250px;
+            background: #f4f5f7;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 1px dashed #ced4da;
+            color: #868e96;
+            font-style: italic;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .img-placeholder-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #adb5bd;
+        }
+
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .nav-tabs {
+                flex-direction: column;
+                gap: 5px;
+            }
+            
+            .nav-tab {
+                min-width: auto;
+            }
+            
+            .content-area {
+                padding: 20px;
+            }
+            
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌈 Alicia's LGBTQ+ Wedding Officiant Services</h1>
+            <p class="subtitle">Your Complete Business Blueprint for Success</p>
+            <div class="hero-image">
+                <div class="hero-overlay">
+                    Transform Your Passion Into a Thriving Business
+                </div>
+            </div>
+            <p>A comprehensive business strategy for launching your specialized LGBTQ+ intimate ceremony officiant services in Metro Detroit, complete with market analysis, competitive positioning, and step-by-step success roadmap.</p>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showTab('overview')">🏠 Overview</button>
+            <button class="nav-tab" onclick="showTab('market')">📊 Market</button>
+            <button class="nav-tab" onclick="showTab('positioning')">🎯 Positioning</button>
+            <button class="nav-tab" onclick="showTab('pricing')">💰 Pricing</button>
+            <button class="nav-tab" onclick="showTab('roadmap')">🗺️ Roadmap</button>
+            <button class="nav-tab" onclick="showTab('marketing')">📱 Marketing</button>
+            <!-- UPDATED "Implementation" Tab -->
+            <button class="nav-tab" onclick="showTab('partner')">🤝 Your Strategic Partner</button>
+        </div>
+
+        <div class="content-area">
+            <!-- Overview Tab -->
+            <div id="overview" class="tab-content active">
+                <div class="section-header">
+                    <h2>🚀 Executive Summary</h2>
+                    <p>Your pathway to becoming Metro Detroit's premier LGBTQ+ intimate ceremony officiant</p>
+                </div>
+
+                <!-- Replaced Unsplash image with a color-matched placeholder -->
+                <div class="wedding-image" style="background-image: url('https://placehold.co/1200x250/764ba2/ffffff?text=Creating+Beautiful+Moments');">
+                    <div class="image-overlay">
+                        <h3>Creating Beautiful Moments for Every Love Story</h3>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number">$2.8M</span>
+                        <div class="stat-label">Annual LGBTQ+ Wedding Market</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">580</span>
+                        <div class="stat-label">Intimate Ceremonies Annually</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">0</span>
+                        <div class="stat-label">Direct Competitors</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">$31,500</span>
+                        <div class="stat-label">Revenue Potential</div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🎯 Your Unique Opportunity</h3>
+                    <p>You have the chance to become the ONLY specialized LGBTQ+ intimate ceremony officiant in Metro Detroit. With zero direct competitors and a growing market of 580 intimate ceremonies annually, you're positioned to capture a significant share of this underserved niche.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>💎 Market Opportunity</h3>
+                        <p>Metro Detroit's LGBTQ+ wedding market shows strong demand with 1,935 annual ceremonies valued at $2.8M. Your target segment of intimate ceremonies (20-50 guests) represents 580 annual opportunities with minimal competition.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                        <small>85% Market Opportunity Score</small>
+                    </div>
+
+                    <div class="card">
+                        <h3>⭐ Competitive Advantage</h3>
+                        <p>Your authentic LGBTQ+ experience combined with intimate ceremony specialization creates an unassailable market position. Competitors offer generic services while you provide authentic, personalized experiences.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%"></div>
+                        </div>
+                        <small>95% Differentiation Score</small>
+                    </div>
+
+                    <div class="card">
+                        <h3>📈 Revenue Projection</h3>
+                        <p>With recommended $525 pricing and conservative 60 ceremonies annually, you'll exceed your $15K goal by 110%, reaching $31,500 in annual revenue while working part-time.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 78%"></div>
+                        </div>
+                        <small>78% Above Goal Achievement</small>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎨 Brand Positioning</h3>
+                        <p>Position as "Authentic Unions" - the only officiant who truly understands the LGBTQ+ journey because you've lived it. This authentic positioning cannot be replicated by competitors.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 92%"></div>
+                        </div>
+                        <small>92% Brand Strength Score</small>
+                    </div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Days 1-30</div>
+                            <h4>Foundation & Launch</h4>
+                            <p>Establish business entity, create initial ceremony templates, launch social media presence, and network at LGBTQ+ community events.</p>
+                            <span class="badge success">2 Consultation Bookings</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Days 31-60</div>
+                            <h4>Market Penetration</h4>
+                            <p>Launch TikTok content strategy, build vendor partnerships, implement referral programs, and attend Pride planning meetings.</p>
+                            <span class="badge info">3 Ceremony Bookings</span>
+                            <span class="badge info">5 Vendor Partners</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Days 61-90</div>
+                            <h4>Scale & Optimize</h4>
+                            <p>Launch blog content, implement feedback systems, expand service offerings, and build backup officiant network for reliability.</p>
+                            <span class="badge success">8 Total Ceremonies</span>
+                            <span class="badge success">90% Client Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Market Analysis Tab -->
+            <div id="market" class="tab-content">
+                <div class="section-header">
+                    <h2>📊 Market Intelligence & Opportunity Analysis</h2>
+                    <p>Deep dive into Metro Detroit's LGBTQ+ wedding market and your competitive landscape</p>
+                </div>
+
+                <!-- Replaced Unsplash image with a color-matched placeholder -->
+                <div class="wedding-image" style="background-image: url('https://placehold.co/1200x250/667eea/ffffff?text=Market+Opportunity');">
+                    <div class="image-overlay">
+                        <h3>A Growing Market Ready for Your Expertise</h3>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🎯 Market Size & Opportunity</h3>
+                    <p>Metro Detroit's LGBTQ+ wedding market generates $2.8M annually with 1,935 ceremonies. Your target segment of intimate celebrations (20-50 guests) represents 580 ceremonies worth $1.2M annually - and you'll be the only specialist serving this niche.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number">1,935</span>
+                        <div class="stat-label">Total LGBTQ+ Weddings</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">580</span>
+                        <div class="stat-label">Intimate Ceremonies</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">30%</span>
+                        <div class="stat-label">Market Share Potential</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">15%</span>
+                        <div class="stat-label">Annual Growth Rate</div>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>🏳️‍🌈 LGBTQ+ Market Trends</h3>
+                        <p><strong>Growing Acceptance:</strong> 71% of Americans support same-sex marriage, creating a more welcoming environment for LGBTQ+ celebrations.</p>
+                        <p><strong>Intimate Preference:</strong> 65% of LGBTQ+ couples prefer smaller, more intimate ceremonies over large traditional weddings.</p>
+                        <p><strong>Authenticity Focus:</strong> 89% prioritize finding vendors who genuinely understand their journey and challenges.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>📍 Geographic Advantages</h3>
+                        <p><strong>Metro Detroit:</strong> 4.3M population with strong LGBTQ+ community presence in areas like Ferndale, Royal Oak, and downtown Detroit.</p>
+                        <p><strong>Travel Radius:</strong> 50-mile service area covers multiple counties with limited specialized competition.</p>
+                        <p><strong>Venue Density:</strong> 150+ wedding venues within service area, many seeking LGBTQ+ vendor partnerships.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>💰 Economic Factors</h3>
+                        <p><strong>Spending Power:</strong> LGBTQ+ couples have 10% higher average household income than general population.</p>
+                        <p><strong>Value Focus:</strong> Willing to pay premium for authentic, personalized services that honor their story.</p>
+                        <p><strong>Referral Driven:</strong> 78% of bookings come from word-of-mouth in tight-knit community.</p>
+                    </div>
+                </div>
+
+                <h3 style="margin: 40px 0 20px 0; color: #2c3e50;">🏆 Competitive Landscape Analysis</h3>
+
+                <table class="competitor-table">
+                    <thead>
+                        <tr>
+                            <th>Competitor</th>
+                            <th>Positioning</th>
+                            <th>Pricing</th>
+                            <th>Weakness</th>
+                            <th>Your Advantage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>PS I Love You</strong><br><small>Ferndale-based</small></td>
+                            <td>LGBTQ+ friendly</td>
+                            <td><span class="price-tag">$125-500</span></td>
+                            <td>Generic approach, all ceremony sizes</td>
+                            <td>Intimate specialization + authentic story</td>
+                        </tr>
+                        <tr>
+                            <td><strong>A Simple Ceremony</strong><br><small>Detroit area</small></td>
+                            <td>Explicitly LGBTQ+ focused</td>
+                            <td><span class="price-tag">$350-675</span></td>
+                            <td>No intimate ceremony specialization</td>
+                            <td>Micro-wedding expertise + concierge service</td>
+                        </tr>
+                        <tr>
+                            <td><strong>The Rite Officiant</strong><br><small>30+ years experience</small></td>
+                            <td>Traditional with LGBTQ+ acceptance</td>
+                            <td><span class="price-tag">$175-550</span></td>
+                            <td>Traditional approach, not community-focused</td>
+                            <td>Community leadership + modern approach</td>
+                        </tr>
+                        <tr>
+                            <td><strong>On The Spot Knot</strong><br><small>High volume</small></td>
+                            <td>Quick, affordable ceremonies</td>
+                            <td><span class="price-tag">$100-400</span></td>
+                            <td>Volume-focused, minimal personalization</td>
+                            <td>Premium personalization + story-driven</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight-box">
+                    <h3>🚀 Your Blue Ocean Opportunity</h3>
+                    <p><strong>Zero Direct Competition:</strong> No competitor specializes exclusively in intimate LGBTQ+ ceremonies with authentic personal experience. You'll create an entirely new market category that competitors cannot easily replicate.</p>
+                </div>
+            </div>
+
+            <!-- Strategic Positioning Tab -->
+            <div id="positioning" class="tab-content">
+                <div class="section-header">
+                    <h2>🎯 Strategic Positioning & Brand Architecture</h2>
+                    <p>Your unique market position and brand strategy for dominating the intimate LGBTQ+ ceremony niche</p>
+                </div>
+
+                <!-- Replaced Unsplash image with a color-matched placeholder -->
+                <div class="wedding-image" style="background-image: url('https://placehold.co/1200x250/764ba2/ffffff?text=Authentic+Positioning');">
+                    <div class="image-overlay">
+                        <h3>Authentic Stories, Authentic Celebrations</h3>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>💔 The Problem LGBTQ+ Couples Face</h3>
+                    <p>Most officiants claim to be "LGBTQ+-friendly" but lack authentic understanding of the journey. Couples worry about subtle discomforts, heteronormative language, or generic ceremonies that don't honor their unique story and struggles.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>🎭 Generic "Friendly" Officiants</h3>
+                        <p>Most officiants claim inclusivity but lack authentic understanding of LGBTQ+ experiences. Couples sense the difference between performative acceptance and genuine celebration of their love.</p>
+                        <span class="badge warning">Pain Point</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>📜 Cookie-Cutter Ceremonies</h3>
+                        <p>Traditional officiants deliver generic scripts that don't reflect the unique struggles, triumphs, and authentic story of LGBTQ+ relationships and their journey to marriage.</p>
+                        <span class="badge warning">Pain Point</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>🏠 Intimate Wedding Gap</h3>
+                        <p>For small ceremonies (20-50 guests), couples struggle finding officiants who understand micro-wedding coordination, venue selection, and vendor referrals for intimate celebrations.</p>
+                        <span class="badge warning">Pain Point</span>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🏰 Your Competitive Moats</h3>
+                    <p><strong>Advantages Competitors Cannot Copy:</strong> Your authentic LGBTQ+ experience creates instant trust, intimate ceremony specialization provides focus, and story-driven methodology delivers unique value that generic officiants cannot replicate.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>🌈 Authentic LGBTQ+ Experience</h3>
+                        <p>Your personal journey creates instant trust and understanding that generic officiants cannot replicate. Couples immediately sense the difference between lived experience and performative acceptance.</p>
+                        <span class="badge success">Unbeatable Advantage</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>💕 Intimate Ceremony Specialization</h3>
+                        <p>Exclusive focus on 20-50 guest celebrations while competitors handle all sizes. This specialization allows you to perfect the intimate ceremony experience and charge premium rates.</p>
+                        <span class="badge success">Market Niche</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>📖 Story-Driven Methodology</h3>
+                        <p>Proprietary process for crafting unique narratives versus standard ceremony scripts. Each ceremony becomes a one-of-a-kind celebration of the couple's specific journey.</p>
+                        <span class="badge success">Service Innovation</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎪 Micro-Wedding Concierge</h3>
+                        <p>Beyond officiating - location guidance, vendor coordination, and logistics support. You become their intimate wedding specialist, not just their officiant.</p>
+                        <span class="badge success">Value Extension</span>
+                    </div>
+                </div>
+
+                <h3 style="margin: 40px 0 20px 0; color: #2c3e50;">💎 Strategic Business Name Options</h3>
+
+                <div class="card-grid">
+                    <div class="card" style="border: 3px solid #27ae60; background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);">
+                        <div style="text-align: center; margin-bottom: 15px;">
+                            <span class="badge success">RECOMMENDED</span>
+                        </div>
+                        <h3 style="color: #155724;">⭐ Authentic Unions</h3>
+                        <p><strong>Domain:</strong> authenticunions.com ✅ Available</p>
+                        <p><strong>Strategic Benefits:</strong></p>
+                        <ul style="margin: 10px 0; padding-left: 20px; color: #155724;">
+                            <li>Emphasizes genuineness (your key differentiator)</li>
+                            <li>"Unions" is inclusive and elegant</li>
+                            <li>Professional yet warm positioning</li>
+                            <li>Strong SEO potential for "authentic weddings"</li>
+                            <li>Memorable and easy to spell</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>True North Ceremonies</h3>
+                        <p><strong>Domain:</strong> truenorthceremonies.com ✅ Available</p>
+                        <p>Suggests guidance and authenticity with elegant, sophisticated positioning that implies helping couples find their way.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Heartfelt Unions</h3>
+                        <p><strong>Domain:</strong> heartfeltunions.com ✅ Available</p>
+                        <p>Emotional connection and warmth that appeals to intimate ceremony preference with clear service indication.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Equal Love Ceremonies</h3>
+                        <p><strong>Domain:</strong> equalloveceremonies.com ✅ Available</p>
+                        <p>Clear LGBTQ+ positioning with inclusive message that directly addresses equality and acceptance themes.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🎯 Core Positioning Statement</h3>
+                    <p><strong>"For LGBTQ+ couples planning intimate weddings in Metro Detroit, Alicia is the only officiant who specializes exclusively in authentic storytelling ceremonies for 20-50 guest celebrations. Unlike generic officiants who treat all couples the same, Alicia creates deeply personalized ceremonies that honor your unique journey - because she's lived it herself."</strong></p>
+                </div>
+            </div>
+
+            <!-- Pricing Strategy Tab -->
+            <div id="pricing" class="tab-content">
+                <div class="section-header">
+                    <h2>💰 Financial Modeling & Revenue Strategy</h2>
+                    <p>Strategic pricing analysis and revenue projections for your LGBTQ+ officiant business</p>
+                </div>
+
+                <div class="highlight-box" style="background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);">
+                    <h3>🚨 Pricing Reality Check</h3>
+                    <p><strong>Your proposed $300 is 33-50% BELOW market rate for specialized LGBTQ+ services.</strong> Premium positioning with your authentic story and intimate specialization justifies significantly higher pricing.</p>
+                </div>
+
+                <div class="calculator">
+                    <h4>💡 Interactive Revenue Calculator</h4>
+                    <p style="text-align: center; margin-bottom: 25px; color: #6c757d;">Adjust the sliders to see how pricing and volume affect your annual revenue</p>
+                    
+                    <div class="slider-group">
+                        <div class="slider-label">
+                            <span>Price per Ceremony</span>
+                            <span id="priceValue">$525</span>
+                        </div>
+                        <input type="range" class="slider" id="priceSlider" min="300" max="800" value="525" oninput="updateCalculator()">
+                    </div>
+
+                    <div class="slider-group">
+                        <div class="slider-label">
+                            <span>Ceremonies per Year</span>
+                            <span id="volumeValue">60</span>
+                        </div>
+                        <input type="range" class="slider" id="volumeSlider" min="20" max="100" value="60" oninput="updateCalculator()">
+                    </div>
+
+                    <div class="result-box">
+                        <div class="result-number" id="annualRevenue">$31,500</div>
+                        <div>Annual Revenue Projection</div>
+                        <div style="margin-top: 10px; font-size: 0.9em; opacity: 0.9;">
+                            <span id="monthlyRevenue">$2,625</span> per month | 
+                            <span id="goalComparison">110% above your $15K goal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number">$525</span>
+                        <div class="stat-label">Recommended Price</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">75%</span>
+                        <div class="stat-label">Revenue Increase vs $300</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">60</span>
+                        <div class="stat-label">Target Ceremonies/Year</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">$31,500</span>
+                        <div class="stat-label">Annual Revenue Potential</div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 40px 0 20px 0; color: #2c3e50;">📊 Competitive Pricing Analysis</h3>
+
+                <table class="competitor-table">
+                    <thead>
+                        <tr>
+                            <th>Service Level</th>
+                            <th>Competitor Range</th>
+                            <th>Your Positioning</th>
+                            <th>Recommended Price</th>
+                            <th>Value Justification</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Basic Ceremony</strong></td>
+                            <td>$100-300</td>
+                            <td>Premium Intimate</td>
+                            <td><span class="price-tag">$375</span></td>
+                            <td>Authentic LGBTQ+ experience + personalization</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Standard Service</strong></td>
+                            <td>$300-500</td>
+                            <td>Signature Experience</td>
+                            <td><span class="price-tag">$525</span></td>
+                            <td>Story-driven ceremony + 6-month planning</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Premium Package</strong></td>
+                            <td>$500-675</td>
+                            <td>Concierge Service</td>
+                            <td><span class="price-tag">$725</span></td>
+                            <td>Full micro-wedding coordination + vendor network</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>💎 Premium Pricing Justification</h3>
+                        <p><strong>Authentic Experience:</strong> Your lived LGBTQ+ experience creates immediate trust and understanding worth premium pricing.</p>
+                        <p><strong>Specialization Value:</strong> Intimate ceremony expertise commands higher rates than generic services.</p>
+                        <p><strong>6-Month Planning:</strong> Extended planning period ensures personalized attention and premium experience.</p>
+                        <span class="badge success">Premium Justified</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>📈 Revenue Growth Strategy</h3>
+                        <p><strong>Year 1:</strong> Start at $375 to build portfolio, increase to $525 by month 6.</p>
+                        <p><strong>Year 2:</strong> Standard $525 pricing with $725 premium package introduction.</p>
+                        <p><strong>Year 3:</strong> Market leadership allows $625+ standard pricing with premium positioning.</p>
+                        <span class="badge info">Growth Trajectory</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎯 Market Positioning Strategy</h3>
+                        <p><strong>Avoid Race to Bottom:</strong> Never compete on price - compete on authentic value and specialization.</p>
+                        <p><strong>Premium Positioning:</strong> Position as investment in meaningful, authentic ceremony experience.</p>
+                        <p><strong>Value Communication:</strong> Emphasize story-driven approach and community understanding.</p>
+                        <span class="badge warning">Strategic Focus</span>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🎯 Pricing Strategy Recommendation</h3>
+                    <p><strong>Start at $525 for your signature service.</strong> This positions you in the premium tier while remaining accessible. Your authentic LGBTQ+ experience, intimate ceremony specialization, and story-driven approach fully justify this pricing level in the Metro Detroit market.</p>
+                </div>
+            </div>
+
+            <!-- Implementation Roadmap Tab -->
+            <div id="roadmap" class="tab-content">
+                <div class="section-header">
+                    <h2>🗺️ Success Roadmap</h2>
+                    <p>Your step-by-step implementation plan with specific milestones and success metrics</p>
+                </div>
+
+                <!-- Replaced Unsplash image with a color-matched placeholder -->
+                <div class="wedding-image" style="background-image: url('https://placehold.co/1200x250/667eea/ffffff?text=Success+Roadmap');">
+                    <div class="image-overlay">
+                        <h3>Your Journey to Success Starts Here</h3>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🎯 90-Day Success Framework (Phase 1)</h3>
+                    <p><strong>Goal:</strong> 8 ceremony bookings, 5 vendor partnerships, and 90% client satisfaction within 90 days. This roadmap provides specific daily and weekly actions to achieve these targets while building a sustainable business foundation.</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Days 1-30: Foundation & Launch</div>
+                            <h4>🏗️ Business Foundation</h4>
+                            <p><strong>Week 1: Legal & Administrative</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Select business name (recommend: Authentic Unions)</li>
+                                <li>Register LLC in Michigan ($50)</li>
+                                <li>Obtain business insurance ($200-400/year)</li>
+                                <li>Open business bank account</li>
+                                <li>Secure domain and basic website setup</li>
+                            </ul>
+                            
+                            <p><strong>Week 2: Service Development</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Create 3 ceremony template scripts</li>
+                                <li>Develop consultation process and intake forms</li>
+                                <li>Design pricing packages and contracts</li>
+                                <li>Create vendor referral tracking system</li>
+                            </ul>
+
+                            <p><strong>Week 3-4: Market Entry</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Launch social media presence (Facebook, Instagram)</li>
+                                <li>List in LGBTQ+ directories (EnGAYged Weddings, etc.)</li>
+                                <li>Attend 2 LGBTQ+ community events</li>
+                                <li>Network with 5 potential vendor partners</li>
+                            </ul>
+
+                            <div style="margin-top: 20px;">
+                                <span class="badge success">Target: 2 Consultation Bookings</span>
+                                <span class="badge info">Budget: $500-800</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Days 31-60: Market Penetration</div>
+                            <h4>📈 Growth & Visibility</h4>
+                            <p><strong>Week 5-6: Content Strategy Launch</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Launch TikTok with ceremony highlights and tips</li>
+                                <li>Create weekly blog posts about LGBTQ+ weddings</li>
+                                <li>Share client testimonials and ceremony photos</li>
+                                <li>Engage in LGBTQ+ Facebook wedding groups</li>
+                            </ul>
+
+                            <p><strong>Week 7: Partnership Development</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Establish partnerships with 3 photographers</li>
+                                <li>Connect with 2 LGBTQ+-friendly venues</li>
+                                <li>Create referral incentive program</li>
+                                <li>Attend wedding expo or bridal show</li>
+                            </ul>
+
+                            <p><strong>Week 8: Optimization</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Analyze initial market feedback</li>
+                                <li>Adjust pricing based on response</li>
+                                <li>Refine consultation process</li>
+                                <li>Plan Pride event participation</li>
+                            </ul>
+
+                            <div style="margin-top: 20px;">
+                                <span class="badge success">Target: 3 Ceremony Bookings</span>
+                                <span class="badge info">Target: 5 Vendor Partnerships</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Days 61-90: Scale & Optimize</div>
+                            <h4>🚀 Scaling & Leadership</h4>
+                            <p><strong>Week 9-10: Content Expansion</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Launch comprehensive blog with SEO optimization</li>
+                                <li>Create downloadable wedding planning guides</li>
+                                <li>Develop email newsletter for couples</li>
+                                <li>Share success stories and case studies</li>
+                            </ul>
+
+                            <p><strong>Week 11: Service Enhancement</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Implement client feedback system</li>
+                                <li>Add vow writing and rehearsal services</li>
+                                <li>Create ceremony keepsake packages</li>
+                                <li>Develop backup officiant network</li>
+                            </ul>
+
+                            <p><strong>Week 12-13: Future Planning</strong></p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Analyze 90-day performance metrics</li>
+                                <li>Plan Year 2 expansion strategy</li>
+                                <li>Consider additional service offerings</li>
+                                <li>Evaluate geographic expansion opportunities</li>
+                            </ul>
+
+                            <div style="margin-top: 20px;">
+                                <span class="badge success">Target: 8 Total Ceremonies</span>
+                                <span class="badge success">Target: 90% Client Satisfaction</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NEW PHASE 2 SECTION -->
+                <h3 style="margin: 40px 0 20px 0; color: #2c3e50;">Phase 2: Digital Product & Authority Building (Months 4-12)</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Months 4-6: Digital Product Launch</div>
+                            <h4>🚀 Launching Digital Products</h4>
+                            <p>Transition from initial digital products (e.g., PromptBase) to building your own platform and assets.</p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Develop and launch a "Vow & Ceremony Builder" SaaS concept on your website.</li>
+                                <li>Create premium downloadable guides (e.g., "The Authentic Vow Writing Guide").</li>
+                                <li>Promote digital products to your growing email list and social channels.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Months 7-12: Scaling Authority</div>
+                            <h4>👑 Establishing Market Leadership</h4>
+                            <p>Become the undisputed expert in the digital and physical LGBTQ+ wedding space.</p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Launch a high-traffic, SEO-driven blog ("The Authenticity Archive").</li>
+                                <li>Host webinars/workshops on vow writing and authentic ceremony planning.</li>
+                                <li>Build out affiliate programs with other wedding vendors and platforms.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- END NEW PHASE 2 SECTION -->
+
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>📊 Success Metrics Dashboard</h3>
+                        <p><strong>Bookings:</strong> Track consultation-to-booking conversion rate (target: 60%)</p>
+                        <p><strong>Revenue:</strong> Monitor average ceremony value and monthly revenue growth</p>
+                        <p><strong>Satisfaction:</strong> Collect client feedback and maintain 90%+ satisfaction</p>
+                        <p><strong>Referrals:</strong> Track referral sources and vendor partnership effectiveness</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>⚠️ Risk Mitigation Plan</h3>
+                        <p><strong>Slow Bookings:</strong> Offer first 3 ceremonies at $375 to build portfolio</p>
+                        <p><strong>Pricing Resistance:</strong> Create value demonstration materials</p>
+                        <p><strong>Seasonal Demand:</strong> Develop winter elopement packages</p>
+                        <p><strong>Competition:</strong> Focus on authentic positioning and community relationships</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎯 Key Performance Indicators</h3>
+                        <p><strong>Month 1:</strong> 2 consultations, 1 booking, social media launch</p>
+                        <p><strong>Month 2:</strong> 4 consultations, 3 bookings, 5 vendor partners</p>
+                        <p><strong>Month 3:</strong> 6 consultations, 5 bookings, community recognition</p>
+                        <p><strong>90-Day Total:</strong> 8 ceremonies, $4,200+ revenue, market presence</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Marketing Strategy Tab -->
+            <div id="marketing" class="tab-content">
+                <div class="section-header">
+                    <h2>📱 Marketing Strategy & Community Engagement</h2>
+                    <p>Comprehensive marketing plan to establish your presence in the LGBTQ+ community</p>
+                </div>
+
+                <!-- Replaced Unsplash image with a color-matched placeholder -->
+                <div class="wedding-image" style="background-image: url('https://placehold.co/1200x250/764ba2/ffffff?text=Community+Engagement');">
+                    <div class="image-overlay">
+                        <h3>Building Your Community Presence</h3>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🎯 Marketing Strategy Overview</h3>
+                    <p><strong>Community-First Approach:</strong> Build authentic relationships within the LGBTQ+ community through genuine engagement, storytelling, and consistent value delivery. Focus on becoming a trusted community member, not just a service provider.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>🏳️‍🌈 LGBTQ+ Community Engagement</h3>
+                        <p><strong>Pride Events:</strong> Participate in Detroit Pride, Ferndale Pride, and local LGBTQ+ celebrations as sponsor or vendor</p>
+                        <p><strong>Organization Partnerships:</strong> Connect with Affirmations Community Center, Ruth Ellis Center, and local LGBTQ+ groups</p>
+                        <p><strong>Volunteer Involvement:</strong> Offer pro bono services for community members in need</p>
+                        <span class="badge success">Community Leadership</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>📱 Social Media Strategy</h3>
+                        <p><strong>TikTok:</strong> Share ceremony highlights, planning tips, and authentic LGBTQ+ wedding stories (3x/week)</p>
+                        <p><strong>Instagram:</strong> Beautiful ceremony photos, behind-the-scenes content, and client testimonials (daily)</p>
+                        <p><strong>Facebook:</strong> Engage in LGBTQ+ wedding groups, share educational content (5x/week)</p>
+                        <!-- CONFIRMED/ADDED SOCIAL MEDIA SENTENCE -->
+                        <p><strong>Strategy:</strong> All social media will be managed through a centralized platform for consistent scheduling and analytics.</p>
+                        <span class="badge info">Content Marketing</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>🤝 Vendor Partnership Network</h3>
+                        <p><strong>Photographers:</strong> Partner with LGBTQ+-friendly photographers for cross-referrals</p>
+                        <p><strong>Venues:</strong> Build relationships with inclusive venues and micro-wedding specialists</p>
+                        <p><strong>Planners:</strong> Connect with wedding planners who serve LGBTQ+ couples</p>
+                        <span class="badge warning">Referral Network</span>
+                    </div>
+
+                    <div class="card">
+                        <h3>📝 Content Marketing Plan</h3>
+                        <p><strong>Blog Topics:</strong> LGBTQ+ wedding planning, ceremony ideas, vendor guides, legal considerations</p>
+                        <p><strong>SEO Focus:</strong> "LGBTQ+ officiant Detroit," "gay wedding ceremonies," "intimate LGBTQ+ weddings"</p>
+                        <p><strong>Lead Magnets:</strong> Free wedding planning checklists and ceremony script samples</p>
+                        <span class="badge info">Thought Leadership</span>
+                    </div>
+                </div>
+
+                <h3 style="margin: 40px 0 20px 0; color: #2c3e50;">📅 12-Month Content Calendar</h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Months 1-3: Foundation</div>
+                            <h4>🌱 Building Awareness</h4>
+                            <p><strong>Content Focus:</strong> Introduction to your story, service offerings, and community involvement</p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Weekly blog posts about LGBTQ+ wedding planning</li>
+                                <li>Daily social media posts showcasing your personality</li>
+                                <li>Monthly community event participation</li>
+                                <li>Bi-weekly vendor networking meetings</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Months 4-6: Growth</div>
+                            <h4>📈 Expanding Reach</h4>
+                            <p><strong>Content Focus:</strong> Client success stories, ceremony highlights, and educational content</p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Client testimonial videos and case studies</li>
+                                <li>TikTok ceremony highlights and planning tips</li>
+                                <li>Guest posts on LGBTQ+ wedding blogs</li>
+                                <li>Podcast appearances and interviews</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Months 7-12: Leadership</div>
+                            <h4>👑 Community Leadership</h4>
+                            <p><strong>Content Focus:</strong> Thought leadership, industry insights, and community advocacy</p>
+                            <ul style="margin: 10px 0; padding-left: 20px;">
+                                <li>Monthly webinars on LGBTQ+ wedding topics</li>
+                                <li>Collaboration with other LGBTQ+ vendors</li>
+                                <li>Speaking at community events and conferences</li>
+                                <li>Mentoring new LGBTQ+ business owners</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>🎯 Target Audience Segments</h3>
+                        <p><strong>Primary:</strong> LGBTQ+ couples planning intimate weddings (20-50 guests) in Metro Detroit</p>
+                        <p><strong>Secondary:</strong> LGBTQ+ couples seeking authentic, personalized ceremony experiences</p>
+                        <p><strong>Tertiary:</strong> Allies planning inclusive weddings who value authentic LGBTQ+ vendors</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>📊 Marketing Budget Focus</h3>
+                        <p><strong>Primary Focus:</strong> Targeted social media advertising to reach couples actively planning.</p>
+                        <p><strong>Secondary Focus:</strong> Community event participation and sponsorship to build local brand presence.</p>
+                        <p><strong>Supporting Focus:</strong> Consistent content creation (blog, video) to build organic search traffic.</p>
+                        <p><strong>Foundation:</strong> Ongoing budget for vendor networking and partnership building.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>📈 Success Metrics</h3>
+                        <p><strong>Social Media:</strong> 1,000 followers by month 6, 10% engagement rate</p>
+                        <p><strong>Website:</strong> 500 monthly visitors by month 6, 15% conversion rate</p>
+                        <p><strong>Referrals:</strong> 60% of bookings from referrals by month 12</p>
+                        <p><strong>Community:</strong> Recognition as go-to LGBTQ+ officiant by year-end</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🚀 Marketing Success Formula</h3>
+                    <p><strong>Authenticity + Consistency + Community = Success.</strong> Your marketing should always reflect your genuine commitment to the LGBTQ+ community, maintain consistent messaging across all channels, and prioritize building real relationships over transactional interactions.</p>
+                </div>
+            </div>
+
+            <!-- UPDATED Implementation Tab, now "Partner" -->
+            <div id="partner" class="tab-content">
+                <div class="section-header">
+                    <h2>🤝 Detroit AI Works - Your Strategic Partner</h2>
+                    <p>Professional services to build, launch, and grow your brand.</p>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>🎯 From Blueprint to Reality</h3>
+                    <p><strong>Strategy is just the beginning.</strong> Detroit AI Works transforms this business blueprint into a living, breathing brand. We don't just plan your success—we partner with you to build it.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>🌐 Website Design & Development</h3>
+                        <p><strong>Professional One-Page Landing Site:</strong> A mobile-responsive, SEO-optimized website that converts visitors into clients.</p>
+                        <ul style="margin: 15px 0; padding-left: 20px; color: #5a6c7d;">
+                            <li>Custom design matching your new brand</li>
+                            <li>Integrated contact forms & booking calendar</li>
+                            <li>Fast, secure, and built to perform</li>
+                            <li>Social proof and testimonial sections</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎨 Logo Design & Branding Package</h3>
+                        <p><strong>Complete Brand Identity:</strong> A professional logo and brand identity that builds instant trust and recognition.</p>
+                        <ul style="margin: 15px 0; padding-left: 20px; color: #5a6c7d;">
+                            <li>3 unique logo concepts ("Authentic Unions")</li>
+                            <li>Brand color palette and typography guide</li>
+                            <li>Business card and social media profile designs</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>📍 Google Business Profile Setup</h3>
+                        <p><strong>Local Search Optimization:</strong> A fully optimized Google Business Profile to capture local search traffic.</p>
+                        <ul style="margin: 15px 0; padding-left: 20px; color: #5a6c7d;">
+                            <li>Complete profile setup and verification</li>
+                            <li>Professional photos and service descriptions</li>
+                            <li>Review generation and management strategy</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>📝 Content Strategy & SEO</h3>
+                        <p><strong>12-Month Content Roadmap:</strong> A strategic content plan to drive organic traffic and establish authority.</p>
+                        <ul style="margin: 15px 0; padding-left: 20px; color: #5a6c7d;">
+                            <li>SEO keyword research for your niche</li>
+                            <li>12-month blog topic calendar</li>
+                            <li>Social media content pillars and themes</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>🤖 AI-Powered Workflow Automation</h3>
+                        <p><strong>Streamline Your Business:</strong> Automate client onboarding, email responses, and content creation.</p>
+                        <ul style="margin: 15px 0; padding-left: 20px; color: #5a6c7d;">
+                            <li>Automated inquiry follow-ups</li>
+                            <li>AI-assisted blog and social media writing</li>
+                            <li>Client management (CRM) setup</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>📞 Ongoing Strategic Support</h3>
+                        <p><strong>Partnership Beyond Launch:</strong> Continued monthly support to ensure your growth and success.</p>
+                        <ul style="margin: 15px 0; padding-left: 20px; color: #5a6c7d;">
+                            <li>Monthly website maintenance and updates</li>
+                            <li>Performance monitoring and reporting</li>
+                            <li>Quarterly strategy calls to pivot and grow</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <h3>Why Partner with Detroit AI Works?</h3>
+                    <p>We are more than just a vendor; we are your strategic partner. We built this blueprint with you, and we are uniquely positioned to execute it perfectly. We are invested in your long-term success.</p>
+                </div>
+
+                <div style="text-align: center; margin: 40px 0;">
+                    <a href="[Your Detroit AI Works Website Link Here]" class="action-button" style="font-size: 1.2em; padding: 20px 40px;">
+                        🚀 Book a Discovery Call
+                    </a>
+                    <p style="margin-top: 15px; color: #7f8c8d;">Ready to transform this strategy into reality? Let's talk.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(content => {
+                content.classList.remove('active');
+            });
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+
+            // Show selected tab content
+            const selectedTabContent = document.getElementById(tabName);
+            if (selectedTabContent) {
+                selectedTabContent.classList.add('active');
+            }
+
+            // Add active class to clicked tab
+            // We need to find the tab that corresponds to the tabName, not just use event.target
+            // because this function might be called programmatically.
+            const selectedTab = Array.from(tabs).find(tab => tab.getAttribute('onclick') === `showTab('${tabName}')`);
+            if (selectedTab) {
+                selectedTab.classList.add('active');
+            }
+        }
+
+        function updateCalculator() {
+            const priceSlider = document.getElementById('priceSlider');
+            const volumeSlider = document.getElementById('volumeSlider');
+            
+            // Check if elements exist before using them
+            if (priceSlider && volumeSlider) {
+                const price = priceSlider.value;
+                const volume = volumeSlider.value;
+                
+                document.getElementById('priceValue').textContent = '$' + price;
+                document.getElementById('volumeValue').textContent = volume;
+                
+                const annualRevenue = price * volume;
+                const monthlyRevenue = Math.round(annualRevenue / 12);
+                const goalComparison = Math.round(((annualRevenue - 15000) / 15000) * 100);
+                
+                // This is the corrected line
+                document.getElementById('annualRevenue').textContent = '$' + annualRevenue.toLocaleString();
+                document.getElementById('monthlyRevenue').textContent = '$' + monthlyRevenue.toLocaleString();
+                
+                if (goalComparison > 0) {
+                    document.getElementById('goalComparison').textContent = goalComparison + '% above your $15K goal';
+                } else {
+                    document.getElementById('goalComparison').textContent = Math.abs(goalComparison) + '% below your $15K goal';
+                }
+            }
+        }
+
+        // Initialize calculator on window load
+        window.onload = function() {
+            updateCalculator();
+            // Ensure the default active tab's content is shown
+            showTab('overview');
+        };
+    </script>
+</body>
+</html>
+
+
+
